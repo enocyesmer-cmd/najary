@@ -1,0 +1,31 @@
+@font-face { font-family:"Caveat"; src:url("../fuentes/caveat-latin-500-normal.woff2") format("woff2"); }
+/* Acceso: nuestra foto */
+  #login { position:fixed; inset:0; z-index:10; overflow:auto; display:flex; padding:20px; color:#161a17;
+           background:radial-gradient(ellipse at 0 100%,#d9042955,transparent 40%),radial-gradient(ellipse at 100% 0,#ff4d8d55,transparent 42%),#1a0a10;
+           }
+  .panel { position:relative; width:min(940px,100%); min-height:620px; margin:auto; display:grid; grid-template-columns:1fr 1fr;
+           background:#fafafa; border-radius:36px; overflow:hidden; box-shadow:0 30px 70px #0004; }
+  .lado { position:absolute; top:0; right:0; width:52%; height:100%; }
+  .lado img { width:100%; height:100%; object-fit:cover; object-position:50% 40%; display:block; }
+  .lado svg { position:absolute; top:0; left:-1px; width:34%; height:100%; }
+  #form { position:relative; align-self:center; justify-self:center; width:min(300px,100%); text-align:center; }
+  #form h1 { font:500 2.6rem "Caveat",cursive; margin-bottom:34px; }
+  label { display:block; text-align:left; margin:0 0 6px 20px; font-size:.85rem; }
+  .campo { position:relative; }
+  input { width:100%; padding:13px 70px 13px 20px; font-size:1rem; border:1px solid #6b706c; border-radius:30px; background:#fffc; color:#161a17; }
+  #ver { position:absolute; right:8px; top:50%; transform:translateY(-50%); border:0; background:none; color:#8d1b3d; cursor:pointer; padding:8px; }
+  .entrar { width:100%; margin-top:22px; padding:14px; border:0; border-radius:30px; background:#8d1b3d; color:#fff; font-size:1rem; cursor:pointer; }
+  .entrar:hover { background:#6d0f2c; }
+  #pista { margin-top:24px; border:0; background:none; color:#8d1b3d; cursor:pointer; font-size:.9rem; }
+  input:focus-visible,button:focus-visible { outline:3px solid #ff4d8d; outline-offset:2px; }
+  #error { min-height:1.4em; margin-top:12px; color:#a4243b; font-size:.95rem; }
+  .temblar { animation:temblar .4s; }
+  @media (max-width:700px) {
+    .panel { grid-template-columns:1fr; min-height:0; border-radius:28px; }
+    .lado { position:relative; width:100%; height:44vh; height:44dvh; }
+    .lado svg { display:none; }
+    #form { padding:24px 0 28px; width:min(300px,86%); }
+    #form h1 { margin-bottom:18px; }
+  }
+  #instalar { width:100%; margin-top:10px; padding:12px; border:2px solid #8d1b3d; border-radius:30px; background:none; color:#8d1b3d; font-size:1rem; cursor:pointer; }
+  #instalar[hidden] { display:none; }

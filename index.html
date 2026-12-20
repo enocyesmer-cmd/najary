@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuestra historia</title>
+  <script>try { if (location.hash !== "#abierto" && sessionStorage.getItem("acceso") !== "si") location.replace("login.html"); } catch (e) {}</script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/historia.css">
+  <link rel="stylesheet" href="css/juego.css">
+  <link rel="stylesheet" href="css/libro.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1a0a10">
+  <link rel="icon" href="iconos/icono-192.png">
+  <link rel="apple-touch-icon" href="iconos/icono-180.png">
+</head>
+<body>
+<div id="barra"></div>
+<main id="contenido"></main>
+<dialog id="carta" aria-labelledby="carta-fecha">
+  <h3 id="carta-fecha"></h3>
+  <div id="carta-texto"></div>
+  <form method="dialog"><button>Cerrar la carta</button></form>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/calendario.js"></script>
+<script src="js/juego.js"></script>
+<script src="js/rompecabezas.js"></script>
+<script src="js/historia.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

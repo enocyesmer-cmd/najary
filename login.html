@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/login.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1a0a10">
+  <link rel="icon" href="iconos/icono-192.png">
+  <link rel="apple-touch-icon" href="iconos/icono-180.png">
+</head>
+<body>
+<div id="login">
+  <div class="panel" id="panel">
+    <div class="lado">
+      <img src="fotos/login.jpg" alt="Nosotros">
+      <svg viewBox="0 0 160 705" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H120C150 90 60 160 75 250S160 370 135 450S60 590 110 705H0Z" fill="#0003"/><path d="M0 0H94C124 90 34 160 49 250S134 370 109 450S34 590 84 705H0Z" fill="#e3c9cf"/><path d="M0 0H68C98 90 8 160 23 250S108 370 83 450S8 590 58 705H0Z" fill="#fafafa"/></svg>
+    </div>
+    <form id="form">
+      <h1>Iniciar sesión</h1>
+      <label for="llave">Llave de acceso</label>
+      <div class="campo">
+        <input type="password" id="llave" autocomplete="off" required>
+        <button type="button" id="ver" aria-label="Mostrar u ocultar la llave">Ver</button>
+      </div>
+      <button type="submit" class="entrar">Entrar</button>
+      <p id="error" role="alert"></p>
+      <button type="button" id="instalar">Instalar la app</button>
+      <button type="button" id="pista">¿Olvidaste tu llave?</button>
+    </form>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/login.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

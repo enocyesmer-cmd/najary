@@ -1,0 +1,9 @@
+:root { --fondo:#07060a; --acento:#ff4d8d; --texto:#fff; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--fondo); color:var(--texto); font-family:"Segoe UI",system-ui,sans-serif;
+         transition:background-color 1s ease; overflow-x:hidden; }
+  h1,h2 { font-family:Georgia,"Times New Roman",serif; font-weight:400; line-height:1.15; }
+
+    @keyframes latir { 50% { transform:scale(1.18); } }
+  @keyframes temblar { 25% { transform:translateX(-10px); } 75% { transform:translateX(10px); } }

@@ -1,0 +1,18 @@
+.juego { width:min(360px,90vw); }
+.marcador { display:flex; justify-content:space-between; margin-bottom:10px; font-size:1.1rem; }
+.juego canvas { display:block; width:100%; aspect-ratio:36/46; border-radius:24px; background:#0007; border:1px solid #ffffff2e; touch-action:none; cursor:pointer; }
+.juego canvas:focus-visible, .jugar:focus-visible { outline:3px solid #fff; outline-offset:2px; }
+.jugar { width:100%; margin-top:12px; padding:14px; border:0; border-radius:30px; background:var(--acento); color:#160008; font-size:1rem; font-weight:700; cursor:pointer; }
+.premio { min-height:3.4em; margin-top:12px; line-height:1.6; }
+
+/* Rompecabezas */
+.puzzle { width:min(360px,90vw); }
+.movimientos { margin-bottom:10px; }
+.tablero { display:grid; grid-template-columns:repeat(3,1fr); gap:4px; transition:gap .6s; }
+.pieza { position:relative; aspect-ratio:1; overflow:hidden; padding:0; border:0; border-radius:8px; background:#000; cursor:pointer; }
+.pieza img { position:absolute; width:300%; height:300%; max-width:none; object-fit:cover; pointer-events:none; }
+.pieza.elegida { outline:4px solid #fff; outline-offset:-4px; }
+.pieza.elegida img { opacity:.65; }
+.pieza:focus-visible { box-shadow:0 0 0 4px var(--acento); }
+.tablero.completo { gap:0; }
+.tablero.completo .pieza { border-radius:0; box-shadow:none; }
